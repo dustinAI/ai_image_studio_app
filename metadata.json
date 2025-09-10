@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Studio",
+  "description": "An advanced web application for generating and editing images using AI. It provides a suite of tools for tasks ranging from photorealistic scene creation and product mockups to sequential art and high-fidelity image composition.",
+  "requestFramePermissions": []
+}
